@@ -1,0 +1,24 @@
+name: flutter_campus_feedback
+description: A Flutter app for student feedback form
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '^3.9.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.3.2
+
+  # Tambahkan dependency lain di bawah sini jika perlu
+  # contoh:
+  # cupertino_icons: ^1.0.6
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/flutter_logo.png
+    - assets/uin_logo.png
